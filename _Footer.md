@@ -1,3 +1,5 @@
+# CentOS下shadowsocks-libev
+
 本脚本适用环境：
 系统支持：CentOS 32或64位
 内存要求：≥128M
